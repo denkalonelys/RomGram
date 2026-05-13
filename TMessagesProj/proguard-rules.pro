@@ -123,3 +123,8 @@
 # Use -keep to explicitly keep any other classes shrinking would remove
 -dontoptimize
 -dontobfuscate
+
+# RomGram custom classes
+-keep class com.romgram.** { *; }
+-keep class com.exteragram.** { *; }
+-keep class com.radolyn.** { *; }
