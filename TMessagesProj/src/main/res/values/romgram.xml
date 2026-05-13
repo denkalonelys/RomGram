@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- RomGram General -->
+    <string name="RomGramPreferences">RomGram Settings</string>
+    <string name="RomGramVersion">RomGram Version</string>
+    <string name="RomGramAbout">Custom Telegram client by RomGram Team</string>
+
+    <!-- Features -->
+    <string name="BamBam">Bam-Bam</string>
+    <string name="BamBamDesc">This feature is in development</string>
+    <string name="LocalNFT">Local NFT</string>
+    <string name="LocalNFTDesc">Mint and collect unique NFTs</string>
+    <string name="LocalStars">Local Stars</string>
+    <string name="LocalStarsDesc">Earn and spend virtual stars</string>
+    <string name="MintNFT">Mint Random NFT</string>
+    <string name="MyNFTs">My NFTs</string>
+    <string name="StarsBalance">Stars Balance</string>
+    <string name="DailyBonus">Claim Daily Bonus</string>
+
+    <!-- Proxy -->
+    <string name="AutoProxy">Auto Proxy</string>
+    <string name="AutoProxyDesc">Automatically find and use the fastest proxy</string>
+    <string name="ProxyPing">Ping</string>
+    <string name="ProxySorting">Sort by ping</string>
+    <string name="BuiltInProxies">Built-in Proxies</string>
+
+    <!-- Admin -->
+    <string name="AdminPanel">Admin Panel</string>
+    <string name="UnblockUserInClient">Unblock User</string>
+    <string name="BlockedUsersClient">Blocked in RomGram</string>
+    <string name="UserIsAdmin">RomGram Developer</string>
+    <string name="UserIsRomGram">RomGram User</string>
+
+    <!-- Premium -->
+    <string name="LocalPremiumDesc">Enable all Telegram Premium features locally</string>
+    <string name="UnlimitedPins">Unlimited Pins</string>
+    <string name="UnlimitedPinsDesc">Pin as many messages as you want</string>
+
+    <!-- Theme -->
+    <string name="GlassTheme">Glass Theme</string>
+    <string name="GlassThemeDesc">Enable glassmorphism UI effects</string>
+    <string name="RumTheme">Rum Dark Theme</string>
+    <string name="RumThemeDesc">Default dark theme with rum-inspired colors</string>
+
+    <!-- Trolling -->
+    <string name="TrollTools">Troll Tools</string>
+    <string name="FakeTyping">Fake Typing</string>
+    <string name="FakeOnline">Fake Online</string>
+    <string name="InvisibleRead">Invisible Read</string>
+    <string name="AntiDelete">Anti-Delete Messages</string>
+    <string name="StealthScreenshot">Stealth Screenshots</string>
+
+    <!-- NFT Market -->
+    <string name="NFTMarket">NFT Marketplace</string>
+    <string name="ClaimAllNFT">Claim All NFTs</string>
+    <string name="GrantStars">Grant Stars</string>
+    <string name="FortuneCookie">Fortune Cookie</string>
+
+    <!-- Plugins -->
+    <string name="PluginManager">Plugin Manager</string>
+
+    <!-- Extras -->
+    <string name="ChatStats">Chat Statistics</string>
+    <string name="CustomFont">Custom Font</string>
+    <string name="MessageEffect">Message Effect</string>
+</resources>

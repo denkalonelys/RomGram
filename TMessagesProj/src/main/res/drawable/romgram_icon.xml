@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FF0D0D0F"
+        android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0"/>
+
+    <!-- Inner circle with gradient effect -->
+    <path
+        android:fillColor="#FF1A1A1E"
+        android:pathData="M54,54m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0"/>
+
+    <!-- Gold ring -->
+    <path
+        android:fillColor="#FFD4A017"
+        android:pathData="M54,54m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0"
+        android:strokeWidth="2"
+        android:strokeColor="#FFD4A017"
+        android:fillType="evenOdd"/>
+
+    <path
+        android:fillColor="#FF1A1A1E"
+        android:pathData="M54,54m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0"/>
+
+    <!-- Rum glass -->
+    <path
+        android:fillColor="#FFD4A017"
+        android:pathData="M40,35 L68,35 L63,70 L45,70 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFF4C430"/>
+
+    <!-- Rum liquid -->
+    <path
+        android:fillColor="#FF8B4513"
+        android:pathData="M43,50 L65,50 L63,70 L45,70 Z"/>
+
+    <!-- Glass shine -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M42,37 L50,37 L48,65 L44,65 Z"/>
+
+    <!-- "R" letter -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,42 L48,62 L52,62 L52,55 L56,62 L60,62 L55,54 L58,50 Q60,45 56,42 Z M52,46 L55,46 Q56,46 56,48 Q56,50 55,50 L52,50 Z"/>
+
+    <!-- Star decoration -->
+    <path
+        android:fillColor="#FFF4C430"
+        android:pathData="M54,25 L55.5,29 L59.5,29 L56.5,31.5 L57.5,35.5 L54,33 L50.5,35.5 L51.5,31.5 L48.5,29 L52.5,29 Z"/>
+
+</vector>
