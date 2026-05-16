@@ -106,6 +106,7 @@ android {
         vectorDrawables.generatedDensities = ['mdpi', 'hdpi', 'xhdpi', 'xxhdpi']
 
         multiDexEnabled true
+        ndk { abiFilters "arm64-v8a" }
 
         externalNativeBuild {
             cmake {
@@ -121,6 +122,7 @@ android {
             minifyEnabled false
             shrinkResources false
             multiDexEnabled true
+        ndk { abiFilters "arm64-v8a" }
             proguardFiles getDefaultProguardFile('proguard-android.txt'), '../TMessagesProj/proguard-rules.pro', '../TMessagesProj/proguard-rules-beta.pro'
             ndk.debugSymbolLevel = 'FULL'
             buildConfigField "String", "BUILD_VERSION_STRING", "\"" + APP_VERSION_NAME + "\""
@@ -137,6 +139,7 @@ android {
             jniDebuggable false
             minifyEnabled true
             multiDexEnabled true
+        ndk { abiFilters "arm64-v8a" }
             proguardFiles getDefaultProguardFile('proguard-android.txt'), '../TMessagesProj/proguard-rules.pro', '../TMessagesProj/proguard-rules-beta.pro'
             ndk.debugSymbolLevel = 'FULL'
             buildConfigField "String", "BUILD_VERSION_STRING", "\"" + APP_VERSION_NAME + "\""
@@ -153,6 +156,7 @@ android {
             jniDebuggable false
             minifyEnabled true
             multiDexEnabled true
+        ndk { abiFilters "arm64-v8a" }
             proguardFiles getDefaultProguardFile('proguard-android.txt'), '../TMessagesProj/proguard-rules.pro', '../TMessagesProj/proguard-rules-beta.pro'
             ndk.debugSymbolLevel = 'FULL'
             buildConfigField "String", "BUILD_VERSION_STRING", "\"" + APP_VERSION_NAME + "\""
@@ -169,6 +173,7 @@ android {
             jniDebuggable false
             minifyEnabled true
             multiDexEnabled true
+        ndk { abiFilters "arm64-v8a" }
             proguardFiles getDefaultProguardFile('proguard-android.txt'), '../TMessagesProj/proguard-rules.pro', '../TMessagesProj/proguard-rules-beta.pro'
             ndk.debugSymbolLevel = 'FULL'
             buildConfigField "String", "BUILD_VERSION_STRING", "\"" + APP_VERSION_NAME + "\""
@@ -185,6 +190,7 @@ android {
             jniDebuggable false
             minifyEnabled true
             multiDexEnabled true
+        ndk { abiFilters "arm64-v8a" }
             proguardFiles getDefaultProguardFile('proguard-android.txt'), '../TMessagesProj/proguard-rules.pro'
             ndk.debugSymbolLevel = 'FULL'
             buildConfigField "String", "BUILD_VERSION_STRING", "\"" + APP_VERSION_NAME + "\""
@@ -202,6 +208,7 @@ android {
             minifyEnabled true
             shrinkResources false
             multiDexEnabled true
+        ndk { abiFilters "arm64-v8a" }
             proguardFiles getDefaultProguardFile('proguard-android.txt'), '../TMessagesProj/proguard-rules.pro'
             ndk.debugSymbolLevel = 'FULL'
             buildConfigField "String", "BUILD_VERSION_STRING", "\"" + APP_VERSION_NAME + "\""
