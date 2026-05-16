@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="AppName">Telegram</string>
-    <string name="AppNameBeta">Telegram Beta</string>
+    <string name="AppName">RomGram</string>
+    <string name="AppNameBeta">RomGram Beta</string>
     <string name="LanguageName">English</string>
     <string name="English">English</string>
     <string name="LanguageNameInEnglish">English</string>
@@ -5523,8 +5523,8 @@
     <string name="GiftPremium">Gift Premium</string>
     <string name="GiftPremiumGifting">Premium Gifting</string>
     <string name="SendAGift">Send a Gift</string>
-    <string name="ProfileSendAGift">Send a Gift</string>
-    <string name="ProfileSendAGiftToChannel">Send a Gift</string>
+    <string name="ProfileSendAGift">Подарить звёзды</string>
+    <string name="ProfileSendAGiftToChannel">Подарить звёзды каналу</string>
     <string name="GiftPremiumActivateForFree">Activate For Free</string>
     <string name="GiftPremiumActivateErrorTitle">You already have Telegram Premium</string>
     <string name="GiftPremiumActivateErrorText">You can activate this gift code after %1$s or **send the link** to a friend.</string>
@@ -9978,7 +9978,7 @@
     <string name="Gift2GiftAnUpgrade">Gift an Upgrade</string>
     <string name="ProfileActionsMessage">Message</string>
     <string name="ProfileActionsDiscuss">Discuss</string>
-    <string name="ProfileActionsGift">Gift</string>
+    <string name="ProfileActionsGift">Звёзды</string>
     <string name="ProfileActionsShare">Share</string>
     <string name="ProfileActionsCall">Call</string>
     <string name="ProfileActionsVideo">Video</string>
